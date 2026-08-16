@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>Brisa · Pastisseria &amp; Obrador — Olot</title>
+<meta name="description" content="Brisa, pastisseria i obrador artesà a Olot. Pa i brioixeria fets a mà cada dia. Carrer Pou del Glaç 21, Olot.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4EED0">
+<link rel="icon" href="assets/img/logo-brisa-clar.webp" type="image/webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+
+<link rel="preload" as="image" href="assets/img/logo-brisa-clar.webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=20260814">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Anar al contingut</a>
+
+<!-- ============ SPLASH ============ -->
+<div class="splash" id="splash" aria-hidden="true">
+  <div class="splash-inner">
+    <div class="splash-word" aria-hidden="true">
+      <span style="--i:0">B</span><span style="--i:1">r</span><span style="--i:2">i</span><span style="--i:3">s</span><span style="--i:4">a</span>
+    </div>
+    <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner container">
+    <a href="#main" class="nav-brand">
+      <img src="assets/img/logo-brisa-clar.webp" alt="Brisa · Pastisseria Obrador" width="36" height="36" class="nav-logo">
+      <span class="nav-brand-text">Brisa</span>
+    </a>
+    <nav class="nav-links" aria-label="Navegació principal">
+      <a href="#obrador"><span class="nav-num">01</span> L'obrador</a>
+      <a href="#carta"><span class="nav-num">02</span> La carta</a>
+      <a href="#encarrecs"><span class="nav-num">03</span> Encàrrecs</a>
+      <a href="#contacte"><span class="nav-num">04</span> Contacte</a>
+    </nav>
+    <a href="#encarrecs" class="btn btn-primary btn-nav-cta">Fer una comanda</a>
+    <button class="nav-burger" id="navBurger" aria-label="Obrir menú" aria-expanded="false" aria-controls="navMobile">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#obrador">01 · L'obrador</a>
+    <a href="#carta">02 · La carta</a>
+    <a href="#encarrecs">03 · Encàrrecs</a>
+    <a href="#contacte">04 · Contacte</a>
+    <a href="#encarrecs" class="btn btn-primary">Fer una comanda</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-texture" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+    <svg class="hero-illustration" aria-hidden="true" viewBox="0 0 420 420" width="420" height="420">
+      <g fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="hero-illustration-path">
+        <path d="M95 235 C95 190 135 150 210 150 C285 150 325 190 325 235 C325 250 305 255 290 245 C275 262 245 268 210 268 C175 268 145 262 130 245 C115 255 95 250 95 235 Z"/>
+        <path d="M150 190 C165 165 195 150 210 150"/>
+        <path d="M210 150 C225 165 250 172 270 190"/>
+        <path d="M120 225 C150 210 270 210 300 225"/>
+        <ellipse cx="210" cy="310" rx="70" ry="8" opacity="0.35"/>
+      </g>
+      <g fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" class="hero-illustration-path" opacity="0.8">
+        <path d="M60 90 C60 90 75 60 95 60 C95 80 80 95 60 90 Z"/>
+        <path d="M60 90 C60 90 45 65 60 45 C75 60 75 80 60 90 Z"/>
+        <path d="M340 320 C340 320 355 295 375 295 C375 315 360 325 340 320 Z"/>
+        <path d="M340 320 C340 320 325 300 340 280 C355 295 355 312 340 320 Z"/>
+      </g>
+    </svg>
+
+    <div class="hero-content container">
+      <p class="hero-kicker reveal">Pastisseria · Obrador — Olot, la Garrotxa</p>
+      <h1 class="hero-title">
+        <span class="reveal">Bri<em>sa</em></span>
+      </h1>
+      <p class="hero-tagline reveal">El pa i la pasta de cada dia, fets a mà a l'obrador.</p>
+      <div class="hero-actions reveal">
+        <a href="#encarrecs" class="btn btn-primary" data-cursor="reservar">
+          Fer una comanda
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#carta" class="btn btn-ghost" data-cursor="veure">Veure la carta</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Fet a mà, cada dia</span><span class="dot">·</span>
+      <span>Carrer Pou del Glaç 21</span><span class="dot">·</span>
+      <span>Olot, la Garrotxa</span><span class="dot">·</span>
+      <span>Encàrrecs per a celebracions</span><span class="dot">·</span>
+      <span>Fleca de forn de llenya</span><span class="dot">·</span>
+      <span>Fet a mà, cada dia</span><span class="dot">·</span>
+      <span>Carrer Pou del Glaç 21</span><span class="dot">·</span>
+      <span>Olot, la Garrotxa</span><span class="dot">·</span>
+      <span>Encàrrecs per a celebracions</span><span class="dot">·</span>
+      <span>Fleca de forn de llenya</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ============ 01 OBRADOR ============ -->
+  <section class="section section-obrador" id="obrador">
+    <div class="container section-grid">
+      <span class="section-watermark" aria-hidden="true">01</span>
+
+      <aside class="section-aside reveal">
+        <span class="section-tag">EST. Olot</span>
+        <p class="section-quote">"El bon pa no s'accelera, s'escolta."</p>
+        <p class="section-meta">Carrer Pou del Glaç, 21<br>17800 Olot, Girona</p>
+      </aside>
+
+      <div class="section-body">
+        <p class="kicker reveal">01 · L'obrador</p>
+        <h2 class="section-title reveal">Un obrador petit, on tot es fa amb les mans.</h2>
+        <p class="lead reveal">A Brisa no hi ha dreceres: el pa lleva el temps que necessita, la pasta de full es plega a mà i el forn s'encén cada matiné abans que surti el sol.</p>
+        <p class="support reveal">Som un equip petit a Olot que estima l'ofici de forner i pastisser tal com s'ha fet sempre: ingredients senzills, temps de repòs i molta cura en cada peça. Cada dia sortim amb el que ha donat l'obrador — ni una peça de més.</p>
+
+        <dl class="fact-list reveal">
+          <div class="fact-item">
+            <dt>Especialitat</dt>
+            <dd>Brioixeria i pa de forn de llenya</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Horari</dt>
+            <dd>Dimarts a divendres, 8:00 — 13:00 h</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Dissabtes</dt>
+            <dd>8:30 — 13:30 h</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Encàrrecs</dt>
+            <dd>Amb 48 h d'antelació</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 CARTA ============ -->
+  <section class="section section-carta" id="carta">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-watermark section-watermark-inline" aria-hidden="true">02</span>
+        <div>
+          <p class="kicker reveal">02 · La carta</p>
+          <h2 class="section-title reveal">El que surt del forn cada matí.</h2>
+          <p class="lead reveal">Una selecció curta que canvia amb l'estació. Aquesta és la carta habitual — pregunta'ns què hem fet avui.</p>
+        </div>
+      </div>
+
+      <div class="carta-grid" data-carta>
+        <!-- Es genera per JS des de lib/manifest.js. Contingut de reserva per si JS falla: -->
+        <article class="carta-card">
+          <span class="carta-tag">Cada dia</span>
+          <p class="carta-cat">Brioixeria</p>
+          <h3>Croissant de mantega</h3>
+          <p>Full cruixent, 27 capes, mantega de proximitat. El clàssic de cada matí.</p>
+        </article>
+        <article class="carta-card">
+          <span class="carta-tag">Cada dia</span>
+          <p class="carta-cat">Fleca</p>
+          <h3>Pa de pagès</h3>
+          <p>Massa mare, fermentació llarga, cocció en forn de llenya. Crosta gruixuda.</p>
+        </article>
+        <article class="carta-card">
+          <span class="carta-tag">Cada dia</span>
+          <p class="carta-cat">Pastisseria</p>
+          <h3>Brownie de xocolata negra</h3>
+          <p>Cacau 70%, nou torrada i una miqueta de flor de sal per damunt.</p>
+        </article>
+        <article class="carta-card">
+          <span class="carta-tag">Encàrrec</span>
+          <p class="carta-cat">Per celebrar</p>
+          <h3>Caixa Brisa</h3>
+          <p>Selecció de peces per portar o regalar, dins la caixa de la casa.</p>
+        </article>
+      </div>
+
+      <div class="carta-menu" aria-label="Carta de pastissos">
+        <div class="carta-menu-header">PASTISSOS</div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>100% XOCOLATA</p>
+            <span>MOUSSE DE XOCOLATA NEGRA AMB CRUIXENT D'AVELLANA, NEULA I NIBS DE CACAO</span>
+          </div>
+          <div class="carta-menu-prices">
+            <span>P, M, G*</span>
+            <strong>35, 42, 60</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>AVELLANA</p>
+            <span>MOUSSE D'AVELLANA AMB CRUIXENT D'AVELLANA I NEULA</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>35, 50, 65</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>BRISA DE LLIMONA</p>
+            <span>TARTALETA DE PASTA BRISA AMB CREMA DE LLIMONA I MERENGUE</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>32, 40, 50</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>BRISA DE FRUITES</p>
+            <span>TARTALETA DE PASTA BRISA AMB CREMA DE VAINILLA I FRUITES DE TEMPORADA</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>35, 47, 55</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>TROPICAL DE MANGO, PASSIÓ I COCO</p>
+            <span>MOUSSE DE MANGO I FRUITA DE LA PASSIÓ AMB CREMA I COMPOTA DE MANGO I BASE DE FINURER DE COCO SENSE GLUTEN</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>38, 50, 65</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>TIRAMISÚ</p>
+            <span>AMB MASCARPONE, CAFÉ I CACAO</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>32, 40, 50</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>BROWNIE</p>
+            <span>DE XOCOLATA 70%</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>32, 42, 52</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-item">
+          <div class="carta-menu-main">
+            <p>CHEESECAKE</p>
+            <span>DE VAINILLA</span>
+          </div>
+          <div class="carta-menu-prices">
+            
+            <strong>32, 45</strong>
+          </div>
+        </div>
+
+        <div class="carta-menu-note">
+          <p>*HI HA TRES MIDES DE PASTISSOS, PETIT (4 A 6 PERSONES), MITJÀ (6 A 8 PERSONES) I GRAN (12 PERSONES).</p>
+          <p>ES RECOMANA ENCARREGAR AMB 3 DIES D'ANTELACIÓ PER ASSEGURAR EL PLÀSTIC DESITJAT.</p>
+        </div>
+
+        <div class="carta-menu-cta">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="13" y="14" width="38" height="36" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M22 22h20M22 30h20M22 38h10M42 42l8-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE 2 (invers) ============ -->
+  <div class="marquee marquee-alt" aria-hidden="true">
+    <div class="marquee-track marquee-track-rev">
+      <span>Mantega · Farina · Massa mare</span><span class="dot">·</span>
+      <span>Cacau 70% · Ametlla torrada</span><span class="dot">·</span>
+      <span>Mel de l'Alta Garrotxa</span><span class="dot">·</span>
+      <span>Ous i llet de proximitat</span><span class="dot">·</span>
+      <span>Mantega · Farina · Massa mare</span><span class="dot">·</span>
+      <span>Cacau 70% · Ametlla torrada</span><span class="dot">·</span>
+      <span>Mel de l'Alta Garrotxa</span><span class="dot">·</span>
+      <span>Ous i llet de proximitat</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ============ 03 ENCÀRRECS ============ -->
+  <section class="section section-encarrecs" id="encarrecs">
+    <div class="container">
+      <div class="encarrecs-card reveal">
+        <span class="section-watermark section-watermark-card" aria-hidden="true">03</span>
+        <div class="encarrecs-content">
+          <p class="kicker kicker-on-dark">03 · Encàrrecs</p>
+          <h2 class="encarrecs-title">Per als dies que ho mereixen.</h2>
+          <p class="encarrecs-body">Aniversaris, comunions, reunions de feina o simplement un diumenge en família: preparem safates i caixes a mida, amb el que cada dia surt de l'obrador. Escriu-nos per WhatsApp i quedem.</p>
+          <a href="#" class="btn btn-primary btn-on-dark" id="whatsappCta" data-cursor="WhatsApp">
+            Fer un encàrrec per WhatsApp
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTE ============ -->
+  <section class="section section-contacte" id="contacte">
+    <div class="container contacte-grid">
+      <div class="reveal">
+        <p class="kicker">04 · Visita'ns</p>
+        <h2 class="section-title">A la Garrotxa, esperant-te a primera hora.</h2>
+        <p class="lead">Passa per l'obrador, escriu-nos o truca'ns. T'ho posem fàcil.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Adreça</span>
+            <a href="https://www.google.com/maps/search/?api=1&query=Carrer+Pou+del+Gla%C3%A7+21+Olot" target="_blank" rel="noopener">Carrer Pou del Glaç, 21 · 17800 Olot</a>
+          </li>
+          <li>
+            <span class="contact-label">Telèfon</span>
+            <a href="tel:+34972000000" data-tel-link>623 050 157</a>
+          </li>
+          <li>
+            <span class="contact-label">Instagram</span>
+            <a href="https://instagram.com/brisa.obrador" target="_blank" rel="noopener">@brisa.obrador</a>
+          </li>
+          <li>
+            <span class="contact-label">Horari</span>
+            <span>Dt–Dv 8:00–13:00 h · Ds 8:30–13:30 h</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contacte-map reveal">
+        <iframe
+          title="Mapa Brisa Pastisseria, Carrer Pou del Glaç 21, Olot"
+          src="https://www.google.com/maps?q=Carrer+Pou+del+Gla%C3%A7+21,+17800+Olot&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-huge" aria-hidden="true">Brisa · Brisa · Brisa · Brisa ·</p>
+    <div class="footer-grid">
+      <div>
+        <img src="assets/img/logo-brisa-clar.webp" alt="Brisa · Pastisseria Obrador" width="44" height="44">
+        <p class="footer-tag">Pastisseria · Obrador · Olot</p>
+      </div>
+      <div>
+        <h3>Com arribar</h3>
+        <p>Carrer Pou del Glaç, 21<br>17800 Olot, Girona</p>
+      </div>
+      <div>
+        <h3>Contacte</h3>
+        <p><a href="tel:+34972000000">623 050 157</a><br>
+        <a href="#" id="whatsappFooter">WhatsApp</a><br>
+        <a href="https://instagram.com/brisa.obrador" target="_blank" rel="noopener">@brisa.obrador</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footerYear">2026</span> Brisa Pastisseria · Obrador</p>
+      <a href="#main" class="footer-top" data-cursor="amunt">↑ Tornar amunt</a>
+    </div>
+  </div>
+</footer>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor-ring" id="cursorRing">
+    <div class="cursor-dot" id="cursorDot"></div>
+  </div>
+  <span class="cursor-label" id="cursorLabel"></span>
+</div>
+
+<script defer src="lib/gsap.min.js"></script>
+<script defer src="lib/ScrollTrigger.min.js"></script>
+<script defer src="lib/manifest.js?v=20260814"></script>
+<script defer src="main.js?v=20260814"></script>
+</body>
+</html>
